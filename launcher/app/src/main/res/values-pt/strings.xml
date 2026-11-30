@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Português (usado em pt-BR e pt-PT) -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="inputs">Entradas</string>
+    <string name="settings">Configurações</string>
+    <string name="no_inputs">Nenhuma entrada externa neste aparelho</string>
+    <string name="live_tv">TV ao vivo</string>
+    <string name="cant_open">Não foi possível abrir</string>
+
+    <string name="greeting_morning">Bom dia</string>
+    <string name="greeting_afternoon">Boa tarde</string>
+    <string name="greeting_evening">Boa noite</string>
+    <string name="greeting_night">Boa noite</string>
+
+    <string name="net_offline">Sem conexão</string>
+    <string name="net_ethernet">Cabo de rede</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_connected">Conectado</string>
+
+    <string name="date_format">EEEE, d \'de\' MMMM</string>
+
+    <string name="menu_add_favorite">Adicionar aos favoritos</string>
+    <string name="menu_remove_favorite">Remover dos favoritos</string>
+    <string name="menu_favorites_full">Favoritos cheios (máx. %d)</string>
+    <string name="menu_move_left">Mover para a esquerda</string>
+    <string name="menu_move_right">Mover para a direita</string>
+    <string name="menu_hide">Ocultar app</string>
+    <string name="menu_app_info">Informações do app</string>
+    <string name="menu_hidden_apps">Apps ocultos (%d)</string>
+    <string name="hidden_header">Selecione um app para mostrá-lo de novo</string>
+    <string name="menu_show_all">Mostrar todos</string>
+    <string name="toast_hidden">%s foi ocultado. Para mostrar de novo: Configurações › Configurações do Glass › Apps ocultos</string>
+
+    <string name="settings_firetv">Configurações do Fire TV</string>
+    <string name="settings_glass">Configurações do Glass</string>
+    <string name="set_on">Ligado</string>
+    <string name="set_off">Desligado</string>
+    <string name="set_bing">Imagem do dia do Bing: %s</string>
+    <string name="set_bing_pick">Imagem exibida: %s</string>
+    <string name="bing_today">hoje</string>
+    <plurals name="bing_days_ago">
+        <item quantity="one">de %d dia atrás</item>
+        <item quantity="other">de %d dias atrás</item>
+    </plurals>
+    <string name="set_dim">Escurecimento do fundo: %s</string>
+    <string name="dim_light">Leve</string>
+    <string name="dim_medium">Médio</string>
+    <string name="dim_strong">Forte</string>
+    <string name="set_back_long_press">Segurar Voltar abre o Glass: %s</string>
+    <string name="set_no_hidden">Nenhum app oculto</string>
+    <string name="set_version">Versão %s</string>
+    <string name="bing_failed">Não foi possível baixar a imagem do Bing</string>
+
+    <string name="set_columns">Colunas da grade: %d</string>
+    <string name="set_grid_labels">Nome dos apps na grade: %s</string>
+    <string name="labels_always">Sempre</string>
+    <string name="labels_focused">Só no selecionado</string>
+    <string name="set_greeting">Saudação e data: %s</string>
+    <string name="set_reset">Restaurar padrão…</string>
+    <string name="reset_header">Restaurar favoritos, ocultos e ajustes?</string>
+    <string name="reset_no">Cancelar</string>
+    <string name="reset_yes">Sim, restaurar padrão</string>
+    <string name="reset_done">Padrão restaurado</string>
+
+    <string name="a11y_label">Botão Home do Glass</string>
+    <string name="a11y_description">Abre o Glass quando a tela inicial da Amazon aparece (cobrindo-a até o Glass ficar pronto) e quando você segura Voltar em qualquer app.</string>
+</resources>
